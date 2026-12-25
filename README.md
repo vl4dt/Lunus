@@ -2,6 +2,10 @@
 
 Lunus is an Android-first prototype for an offline-first AI study coach. The initial app proves the core study loop with mocked AI before adding Google AI Edge/LiteRT inference.
 
+## Why I built this
+
+Generic flashcard apps make everyone memorize the same deck. I wanted a study coach that works from *my* material: paste your source notes, get draft cards you review and approve, then study in Review or Exam mode against what you actually got wrong — offline-first, with on-device inference (LiteRT) as the end goal instead of a cloud subscription.
+
 ## Current Prototype
 
 - Create subject/exam spaces.
